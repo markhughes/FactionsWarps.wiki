@@ -11,3 +11,7 @@ This plugin adds faction-based warps!
 
 
 </p>
+
+# FactionsWarps
+
+FactionsWarps adds faction-based warps to your factions - creating a more powerful factions environment. 
