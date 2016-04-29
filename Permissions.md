@@ -12,7 +12,7 @@ This plugin adds faction-based warps!
 
 </p>
 
-# Permission
+# Permissions
 
 | Permission | Description |
 | -------- | ---------- | ----------- |
